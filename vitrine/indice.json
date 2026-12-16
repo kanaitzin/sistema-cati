@@ -1,0 +1,65 @@
+{
+  "gravadoEm": "2026-12-16T17:38:55.123Z",
+  "contas": [
+    {
+      "login": "demo.coordenacao",
+      "nome": "Marta Albuquerque",
+      "papel": "C",
+      "papelNome": "Coordenação"
+    },
+    {
+      "login": "demo.servicosocial",
+      "nome": "Renata Siqueira",
+      "papel": "SS",
+      "papelNome": "Serviço Social"
+    },
+    {
+      "login": "demo.secretaria",
+      "nome": "Lucas Ferraz",
+      "papel": "S",
+      "papelNome": "Secretaria (aprendiz)"
+    },
+    {
+      "login": "demo.monitoria1",
+      "nome": "Camila Duarte",
+      "papel": "M",
+      "papelNome": "Monitoria"
+    },
+    {
+      "login": "demo.educador.ei1",
+      "nome": "Rafael Campos",
+      "papel": "E",
+      "papelNome": "Educador(a) social de sala"
+    },
+    {
+      "login": "demo.educador.scfv1",
+      "nome": "Bruno Teixeira",
+      "papel": "E",
+      "papelNome": "Educador(a) social de sala"
+    },
+    {
+      "login": "demo.salarecursos",
+      "nome": "Patrícia Lemos",
+      "papel": "SR",
+      "papelNome": "Sala de Recursos / AEE"
+    },
+    {
+      "login": "demo.educacaofisica",
+      "nome": "Tiago Rocha",
+      "papel": "EF",
+      "papelNome": "Educação Física"
+    },
+    {
+      "login": "demo.musicalizacao",
+      "nome": "Larissa Vieira",
+      "papel": "MU",
+      "papelNome": "Musicalização"
+    },
+    {
+      "login": "demo.tecnico",
+      "nome": "Equipe Técnica (demo)",
+      "papel": "T",
+      "papelNome": "Administração técnica"
+    }
+  ]
+}
