@@ -10,8 +10,10 @@ frequência, portfólios e demais áreas).
 
 - **Todos os dados são fictícios.** Nomes, turmas, famílias, frequências e registros foram gerados por computador
   (alguns meses de história simulada). Não há dado de nenhuma criança, família ou profissional real, nem fotos.
-- **Nada é salvo.** O site mostra as telas como ficaram gravadas: dá para navegar, abrir menus, turmas, abas e
-  detalhes, trocar de cargo na tela de entrada e mudar o tema. Cadastrar e alterar de verdade só no sistema completo.
+- **Dá para cadastrar e editar, de mentirinha.** Trocar a escola ou o telefone, incluir um familiar, mudar um horário,
+  pôr uma criança na lista de espera: a tela responde como no sistema de verdade, mostrando quando e por quem foi a
+  última alteração. Mas tudo fica só na memória da página: ao sair, trocar de cargo, recarregar ou fechar, volta ao
+  original. Nada é enviado a lugar nenhum.
 - **Não é o sistema no ar.** O código do sistema fica em repositório privado; hospedagem e domínio definitivos ainda
   serão decididos pela instituição.
 
