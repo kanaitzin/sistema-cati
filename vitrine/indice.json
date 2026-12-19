@@ -1,5 +1,5 @@
 {
-  "gravadoEm": "2026-12-19T18:14:11.614Z",
+  "gravadoEm": "2026-12-19T19:24:47.679Z",
   "contas": [
     {
       "login": "demo.coordenacao",
@@ -17,7 +17,7 @@
       "login": "demo.secretaria",
       "nome": "Lucas Ferraz",
       "papel": "S",
-      "papelNome": "Secretaria (aprendiz)"
+      "papelNome": "Aprendiz"
     },
     {
       "login": "demo.monitoria1",
@@ -29,13 +29,13 @@
       "login": "demo.educador.ei1",
       "nome": "Rafael Campos",
       "papel": "E",
-      "papelNome": "Educador(a) social de sala"
+      "papelNome": "Educador(a) social"
     },
     {
       "login": "demo.educador.scfv1",
       "nome": "Bruno Teixeira",
       "papel": "E",
-      "papelNome": "Educador(a) social de sala"
+      "papelNome": "Educador(a) social"
     },
     {
       "login": "demo.salarecursos",
@@ -54,12 +54,6 @@
       "nome": "Larissa Vieira",
       "papel": "MU",
       "papelNome": "Musicalização"
-    },
-    {
-      "login": "demo.tecnico",
-      "nome": "Equipe Técnica (demo)",
-      "papel": "T",
-      "papelNome": "Administração técnica"
     }
   ]
 }
